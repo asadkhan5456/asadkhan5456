@@ -2,9 +2,8 @@
 ### Hi there 👋, Asad Khan
 
 
-#### Aspiring Data Scientist
-
 A Master in Information and Electrical Engineering. With over 4 year experience working in the field of AI with expertise ranging from Data Analysis, Data scientist to machine learning with an interest in analyzing large datasets with statistical techniques and data analysis.
+
 I really enjoy learning new things related to field of AI , currently learning to get critical insights from the data using Business Intelligence tools such as Power BI and Tableau
 
 
@@ -17,9 +16,6 @@ Skills: Python / SQL / Machine learning / Data Visualization / Pandas, Numpy / E
 
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/asadkhan5456)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/www.linkedin.com/in/ak54/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/@addy1016)  
-
-
-
 
 
 <!---
