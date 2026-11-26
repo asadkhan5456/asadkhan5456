@@ -8,25 +8,17 @@ Currently: AI Engineer (Solution Architect – Data & AI) at PlanB GmbH.
 
 ---
 
-#### Selected work (client names withheld)
+#### What I work on
 
-**Production multi-agent PDF platform · aviation IT services**
-Multi-agent system that turns PDF documents into a predefined structured format. Over 90 % extraction accuracy at handover, built for 50–70 documents per day. Kafka between components, hosted on Azure. I owned architecture, implementation and deployment.
+**Multi-agent document processing** – production systems that turn PDFs and other business documents into structured data for downstream systems, with event-driven components on Azure.
 
-**MCP-based document intelligence · technology client**
-Agent workflows for complex documents (PDF, Word, tables, images) with extraction tools exposed through the Model Context Protocol. Statistical validation of agent output and a 111-invoice test with a full issue report. Deployed into the client's Kubernetes environment with Helm.
+**MCP-based document intelligence** – agent workflows for complex documents (PDF, Word, tables, images), with conversion and extraction exposed as Model Context Protocol tools, validated agent output and Kubernetes deployment.
 
-**Enterprise data platform for chromatography data · industrial client**
-Metadata-driven Python/PySpark pipelines in Microsoft Fabric (Lakehouse, Delta Lake): 11 data streams, millions of records per week, ontology-based standardization as the foundation for AI and ML use cases.
+**Data platforms for AI** – metadata-driven PySpark pipelines in Microsoft Fabric that prepare industrial and scientific data for AI and ML use cases.
 
-**Multilingual voice assistant for industrial machines · Albert Handtmann**
-Voice assistant for filling and portioning machines using Azure OpenAI and Whisper, tested in production at customer sites. Plus MLOps on Azure and a process-monitoring model predicting product quality at 95 % accuracy.
+**Voice AI for industrial machines** – a multilingual voice assistant on Azure OpenAI and Whisper, tested in production at customer sites (Albert Handtmann), plus MLOps on Azure.
 
----
-
-#### Building in public
-
-🚧 **[DokuPilot](https://github.com/asadkhan5456/dokupilot)** – an MCP-native document agent for German business documents: classifies invoices, purchase orders and delivery notes, checks invoices against § 14 UStG, runs a three-way match and routes unclear cases to a human. Measured with an eval harness on synthetic data.
+<sub>Client names and figures are withheld. Happy to go into detail in an interview.</sub>
 
 ---
 
@@ -40,3 +32,11 @@ Voice assistant for filling and portioning machines using Azure OpenAI and Whisp
 ---
 
 🌐 [Portfolio](https://asadkhan5456.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/ak54/)
+
+<!-- Add this block back once the DokuPilot repo is public:
+
+#### Building in public
+
+🚧 **[DokuPilot](https://github.com/asadkhan5456/dokupilot)** – an MCP-native document agent for German business documents: classifies invoices, purchase orders and delivery notes, checks invoices against § 14 UStG, runs a three-way match and routes unclear cases to a human. Measured with an eval harness on synthetic data.
+
+-->
