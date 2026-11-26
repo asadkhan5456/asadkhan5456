@@ -1,24 +1,42 @@
+### Hi, I'm Asad 👋
 
-### Hi there 👋, Asad Khan
+**AI Engineer · Agentic systems, MCP and Azure · Aalen, Germany**
 
+I build multi-agent AI systems that do real work in enterprises: reading documents, extracting and validating data, and handing it to the systems that run the business. I take them from architecture to production, usually as the main developer and the client's technical contact.
 
-A Master in Information and Electrical Engineering. With over 4 year experience working in the field of AI with expertise ranging from Data Analysis, Data scientist to machine learning with an interest in analyzing large datasets with statistical techniques and data analysis.
+Currently: AI Engineer (Solution Architect – Data & AI) at PlanB GmbH.
 
-I really enjoy learning new things related to field of AI , currently learning to get critical insights from the data using Business Intelligence tools such as Power BI and Tableau
+---
 
+#### Selected work (client names withheld)
 
-Skills: Python / SQL / Machine learning / Data Visualization / Pandas, Numpy / EDA / Flask / HTML / CSS
+**Production multi-agent PDF platform · aviation IT services**
+Multi-agent system that turns PDF documents into a predefined structured format. Over 90 % extraction accuracy at handover, built for 50–70 documents per day. Kafka between components, hosted on Azure. I owned architecture, implementation and deployment.
 
-- 🌱 I’m currently learning Deep Learning 
-- 👯 I’m looking to collaborate on any project related to Data Science, Data Analysis and Machine Learning  
-- 🤔 I’m looking for help with Data Analysis with Tableau 
-- ⚡ Fun fact: Data is Everywhere 
+**MCP-based document intelligence · technology client**
+Agent workflows for complex documents (PDF, Word, tables, images) with extraction tools exposed through the Model Context Protocol. Statistical validation of agent output and a 111-invoice test with a full issue report. Deployed into the client's Kubernetes environment with Helm.
 
+**Enterprise data platform for chromatography data · industrial client**
+Metadata-driven Python/PySpark pipelines in Microsoft Fabric (Lakehouse, Delta Lake): 11 data streams, millions of records per week, ontology-based standardization as the foundation for AI and ML use cases.
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/asadkhan5456)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/www.linkedin.com/in/ak54/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/@addy1016)  
+**Multilingual voice assistant for industrial machines · Albert Handtmann**
+Voice assistant for filling and portioning machines using Azure OpenAI and Whisper, tested in production at customer sites. Plus MLOps on Azure and a process-monitoring model predicting product quality at 95 % accuracy.
 
+---
 
-<!---
-asadkhan5456/asadkhan5456 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+#### Building in public
+
+🚧 **[DokuPilot](https://github.com/asadkhan5456/dokupilot)** – an MCP-native document agent for German business documents: classifies invoices, purchase orders and delivery notes, checks invoices against § 14 UStG, runs a three-way match and routes unclear cases to a human. Measured with an eval harness on synthetic data.
+
+---
+
+#### Stack
+
+**Agents & LLMs:** LangGraph · MCP / FastMCP · Azure OpenAI · tool calling · document intelligence · structured extraction
+**Engineering:** Python · FastAPI · Docker · Kubernetes · Helm · CI/CD · Kafka · Airflow
+**Cloud & data:** Microsoft Azure · Azure AI Foundry · Microsoft Fabric · PySpark · Delta Lake · SQL
+**ML:** PyTorch · scikit-learn · Hugging Face · MLOps
+
+---
+
+🌐 [Portfolio](https://asadkhan5456.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/ak54/)
